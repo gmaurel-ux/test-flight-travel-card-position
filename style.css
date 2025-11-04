@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #EBEBEB;
+}
+main {
+    font-family: Inter;
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    width: max-content;
+    margin: auto;
+    margin-top: 10%;
+}
+.img-central-park {
+    position: relative;
+}
+.New-YORK {
+    background-color: hsla(0, 0%, 23%, 0.7);
+    position: absolute;
+    border-radius: 8px;
+    top: 40%;
+    margin-left: 20px;
+    color: #FFFFFF;
+}
+.PP-Group {
+    display: flex;
+    justify-content: center;
+}
+.pp {
+    position: absolute;
+    top: 40%;
+    border-radius: 999px;
+    border: 5px solid #E3E3E3;
+    height: 150px;
+    width: 150px;
+}
+.online {
+    position: absolute;
+    top: 55%;
+    left: 52%;
+    width: 42px;
+    height: 42px;
+}
+.title-Group-Text {
+    margin: 20px;
+}
+.text-Bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 15px;
+}
+.text-Bar-co {
+    display: flex;
+    flex-direction: column;
+}
+h2 {
+    color: #939393;
+    font-size: medium;
+}
+.G-text {
+    color: #939393;
+    font-size: bold;
+}
+.Bar {
+    display: flex;
+    justify-content: center;
+    background-color: #939393;
+    border-radius: 999px;
+    border: 5px solid #939393;
+}
+.miles {
+    background-color: #E0A863;
+    width: 100px;
+}
